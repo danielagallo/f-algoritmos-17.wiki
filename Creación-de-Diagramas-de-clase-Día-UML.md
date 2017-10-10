@@ -1,5 +1,0 @@
-# Definición:
-gojsodasdpondsdadadaddad
-## ### conclusiones
-### conlusinoes 
-
