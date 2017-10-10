@@ -32,7 +32,9 @@ Con **DIA** podemos crear distintos tipos de diagramas:
 * El software DIA nos facilita la creación de los diagramas mediante distintas herramientas y relaciones.
 
 5. **RECOMENDACIONES:**
-* 
+* UML no es el único lenguaje de modelado que existe, pero si es el más usado y conocido en la actualidad. 
+* La ingeniería inversa se puede facilitar si se hace uso del UML.
+
 6. **BIBLIOGRAFÍA:**
 
 https://es.wikipedia.org/wiki/Dia_(programa)
@@ -42,3 +44,7 @@ http://jbgarcia.webs.uvigo.es/asignaturas/TO/usoDia/index.html
 https://users.dcc.uchile.cl/~psalinas/uml/modelo.html
 
 7. **ANEXOS:**
+
+![Herramienta DIA-UML](https://ugc.kn3.net/i/origin/http://dia-installer.de/screenshots/highslide/images/large/dia0.97win7.png)
+
+![Diagrama de Clases UML](https://users.dcc.uchile.cl/~psalinas/uml/img/modelo/herencia2.jpg)
