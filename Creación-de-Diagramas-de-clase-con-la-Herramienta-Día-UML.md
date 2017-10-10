@@ -45,6 +45,8 @@ https://users.dcc.uchile.cl/~psalinas/uml/modelo.html
 
 7. **ANEXOS:**
 
-![Herramienta DIA-UML](https://ugc.kn3.net/i/origin/http://dia-installer.de/screenshots/highslide/images/large/dia0.97win7.png)
+Diagrama de clases usando la herramienta DIA-UML
+
+![Herramienta DIA-UML](http://cache.filehippo.com/img/ex/5750__dia_diagram_2_27_10_15.png)
 
 ![Diagrama de Clases UML](https://users.dcc.uchile.cl/~psalinas/uml/img/modelo/herencia2.jpg)
