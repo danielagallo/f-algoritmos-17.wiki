@@ -29,5 +29,12 @@ Este tipo de constructor se lo llama como constructor no-args, ya que no recibe 
 6. **BIBLIOGRAFÍA:**    
 http://programandoenjava.over-blog.es/article-32829724.html    
 http://java-white-box.blogspot.com/2013/12/javaplayer-constructores-en-java-que-es.html
+7. **ANEXOS:**
 
+**Ejemplo Constructor Copia**
 
+![Constructor java copia](http://4.bp.blogspot.com/-eEktedc_-aM/Up4QiaaZY2I/AAAAAAAAA6U/-Iu1jVi9k_w/s1600/02.jpg)
+
+**Ejemplo Constructor por Defecto**
+
+![Constructor por Defecto](http://1.bp.blogspot.com/-J6nNf6HVCSc/Up4OMGmWFyI/AAAAAAAAA50/CFeHO-y0Cac/s1600/03.jpg)
