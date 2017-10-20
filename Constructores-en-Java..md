@@ -1,0 +1,33 @@
+1. **FECHA:** 20/10/2017.
+2. **TEMA:** Constructores en Java.
+3. **Desarrollo:** 
+## ¿Qué es un constructor Java?
+Un constructor es un método especial de una clase que se llama automáticamente siempre que se declara un objeto de esa clase.     
+Por ser métodos, los constructores también aceptan parámetros.
+## Funcionamiento del constructor Java:
+Cuando se crea un objeto en java se realiza las siguientes operaciones de forma automática:
+* Se asigna memoria para el objeto.
+* Se inicializa los atributos de estos objetos con los valores predeterminados por el sistema.
+* Se llama al constructor de la clase que puede ser uno entre varios.
+## Características de los Constructores:
+* Un constructor, tiene el mismo nombre de la clase a la cual pertenece.
+* No puede ser Heredado.
+* No retorna ningún valor (Ni void), por lo cual no debe especificarse ningún tipo de dato.
+* Debe declararse como public, sólo en casos realmente extraordinarios será de otro tipo.
+* En una clase puede haber varios constructores con el mismo nombre y distinto número de argumentos es decir se puede sobrecargar.
+* Es el primer método que se ejecuta.
+* Se ejecuta de forma automática.
+## Tipos de Constructores:
+* **Constructor por Defecto:** Es un constructor sin parámetros que no hace nada. Los atributos del objeto son iniciados con los valores predeterminados por el sistema.                                       
+Este tipo de constructor se lo llama como constructor no-args, ya que no recibe parámetros.
+* **Constructor Copia:** Tiene un solo argumento, el cual es una referencia a un objeto de la misma clase que será desde el que queremos copiar.
+* **Constructor Común:** Es aquel que recibe parámetros para asignarles valores iniciales a los datos, al crear la instancia, se usa parámetros para inicializar.
+4. **CONCLUSIONES:**
+* 
+5. **RECOMENDACIONES:**
+* 
+6. **BIBLIOGRAFÍA:**    
+http://programandoenjava.over-blog.es/article-32829724.html    
+http://java-white-box.blogspot.com/2013/12/javaplayer-constructores-en-java-que-es.html
+
+
