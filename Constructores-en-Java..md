@@ -23,12 +23,22 @@ Este tipo de constructor se lo llama como constructor no-args, ya que no recibe 
 * **Constructor Copia:** Tiene un solo argumento, el cual es una referencia a un objeto de la misma clase que será desde el que queremos copiar.
 * **Constructor Común:** Es aquel que recibe parámetros para asignarles valores iniciales a los datos, al crear la instancia, se usa parámetros para inicializar.
 4. **CONCLUSIONES:**
-* 
+* Permiten la visibilidad y modificación de los valores o parámetros de los objetos.
+* Poseen niveles de seguridad de los objetos: Publico, Privado y Protegido.
+* Los objetos (variables) pueden ser inicializados por el programador o también por defecto los inicializa java (null).
+* Un constructor lleva el mismo nombre de la clase.
+* Utilizamos constructores para crear objetos. Es la única forma en java.
 5. **RECOMENDACIONES:**
-* 
+* Manipular constructores ya que cuando no se los utiliza un objeto se elimina y libera automáticamente recursos de memoria a través del garbage collector.
+* Inicializar las variables para el uso correcto de los objetos a través de los inicializadores que propone java, utilizar para evitar problemas.
+* Los constructores se diferencian en su tipo y numero de parámetros.
+* Crear al menos un constructor por cada clase.
+* Llamar a un constructor desde otro constructor.
 6. **BIBLIOGRAFÍA:**    
-http://programandoenjava.over-blog.es/article-32829724.html    
-http://java-white-box.blogspot.com/2013/12/javaplayer-constructores-en-java-que-es.html
+* http://programandoenjava.over-blog.es/article-32829724.html    
+* http://java-white-box.blogspot.com/2013/12/javaplayer-constructores-en-java-que-es.html
+* http://www.mundojava.net/definicion-de-constructores-de-una-clase.html?Pg=java_inicial_4_4_5.html
+* https://preparandoscjp.wordpress.com/2011/06/08/orientacion-a-objetos-vi-constructores/
 7. **ANEXOS:**
 
 **Ejemplo Constructor Copia**
